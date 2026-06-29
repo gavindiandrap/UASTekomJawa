@@ -1,0 +1,45 @@
+# =============================================
+# Contoh Program Bahasa Jawa Jogja
+# File: contoh.jawa
+# =============================================
+
+# Deklarasi variabel
+gawe x = 10
+gawe y = 20
+gawe hasil = x + y
+
+# Cetak ke layar
+critakke("=== Program Bahasa Jawa Jogja ===")
+critakke("Nilai x:")
+critakke(x)
+critakke("Nilai y:")
+critakke(y)
+critakke("Hasil x + y:")
+critakke(hasil)
+
+# Kondisi if / else
+yen (hasil > 25):
+    critakke("Akeh tenan hasile!")
+nek ora:
+    critakke("Cilik ae hasile")
+
+# Perulangan while
+critakke("Ngitung seko 1 nganti 5:")
+gawe i = 1
+selawase (i <= 5):
+    critakke(i)
+    gawe i = i + 1
+
+# Operasi float
+gawe pi = 3.14
+gawe r = 7
+gawe luas = pi * r * r
+critakke("Luas lingkaran:")
+critakke(luas)
+
+# Boolean
+gawe lulus = bener
+yen (lulus == bener):
+    critakke("Selamat, kamu lulus!")
+nek ora:
+    critakke("Nyoba maneh yo!")
